@@ -1,0 +1,25 @@
+# 运行日志
+logs/*.txt
+logs/*.log
+logs/*.md
+logs/.guest_cmd_*
+
+# 运行状态
+state/*.env
+state/*.pid
+state/*.log
+
+# 本地大文件（按需放开）
+artifacts/images/*.img
+artifacts/images/*.qcow2
+artifacts/images/*.raw
+artifacts/images/*.tar
+artifacts/images/*.tar.gz
+artifacts/images/*.xz
+
+# 本地二进制
+artifacts/bin/*
+!artifacts/bin/.gitkeep
+
+# 临时目录
+.tmp/
